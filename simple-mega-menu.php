@@ -6,7 +6,7 @@
  * Requires PHP:      7.2
  * Version:           0.2.2
  * Author:            Jensen SIU
- * Author URI:        https://www.jensen.siu.net
+ * Author URI:        https://www.jensen-siu.net
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Update URI:        https://github.com/seangoogoo/simple-mega-menu

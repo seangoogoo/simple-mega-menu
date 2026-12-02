@@ -5,6 +5,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Fixed
+
+- Author URI: https://www.jensen-siu.net (the previous domain was wrong).
+
 ## [0.2.2] - 2026-11-18
 
 ### Fixed
