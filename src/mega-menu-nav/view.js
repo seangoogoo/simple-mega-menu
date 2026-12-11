@@ -78,7 +78,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 document.documentElement.style.setProperty('--smm-nav-height', Math.round(entries[0].contentRect.height) + 'px')
                 //* Without a <header>, the nav width is not meaningful: compare the viewport width instead (same as the CSS media query)
                 const observedWidth = header === smmNav ? document.documentElement.clientWidth : entries[0].contentRect.width
-                isCurrentlyMobileView = observedWidth <= parseFloat(smmBreakpoint)
+                const isCurrentlyMobileView = observedWidth <= parseFloat(smmBreakpoint)
 
 				//* Auto-close opened burger menu and mega menu items when changing from mobile to desktop
 				if(isMobileView !== isCurrentlyMobileView) {
